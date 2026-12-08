@@ -1,0 +1,5 @@
+build/
+*.exe
+launcher.cfg
+.DS_Store
+Thumbs.db
